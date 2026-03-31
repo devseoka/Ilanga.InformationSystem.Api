@@ -1,0 +1,39 @@
+FROM mcr.microsoft.com/dotnet/aspnet:8.0 AS base
+WORKDIR /app
+EXPOSE 8080
+EXPOSE 8081
+
+FROM mcr.microsoft.com/dotnet/sdk:8.0 AS build
+ARG BUILD_CONFIGURATION=Release
+WORKDIR /src
+
+COPY ["Ilanga.InformationSystem.Api/Ilanga.InformationSystem.Api.csproj", "Ilanga.InformationSystem.Api/"]
+COPY ["Ilanga.InformationSystem.Application/Ilanga.InformationSystem.Application.csproj", "Ilanga.InformationSystem.Application/"]
+COPY ["Ilanga.InformationSystem.Infrastructure/Ilanga.InformationSystem.Infrastructure.csproj", "Ilanga.InformationSystem.Infrastructure/"]
+COPY ["Ilanga.InformationSystem.Domain/Ilanga.InformationSystem.Domain.csproj", "Ilanga.InformationSystem.Domain/"]
+
+RUN dotnet restore "Ilanga.InformationSystem.Api/Ilanga.InformationSystem.Api.csproj"
+
+COPY . .
+
+WORKDIR "/src/Ilanga.InformationSystem.Api"
+
+
+RUN dotnet build Ilanga.InformationSystem.Api.csproj -c Release -o /app/build
+
+
+FROM build AS publish
+WORKDIR "/src/Ilanga.InformationSystem.Api"
+
+RUN dotnet publish Ilanga.InformationSystem.Api.csproj -c Release -o /app/publish
+
+
+FROM base AS final
+WORKDIR /app
+COPY --from=publish /app/publish .
+
+ENV ASPNETCORE_URLS="https://+:8081;http://+:8080"
+ENV ASPNETCORE_Kestrel__Certificates__Default__Path=/https/dev.pfx
+ENV ASPNETCORE_Kestrel__Certificates__Default__Password=P@ssw0rd
+
+ENTRYPOINT ["dotnet", "Ilanga.InformationSystem.Api.dll"]

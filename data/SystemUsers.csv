@@ -1,0 +1,8 @@
+Firstname,Surname,Manufacturer,EmailAdress,Is Tenant Admin,Is Super User,DateCreated,DateModified,IsDeleted
+Pekka,Lundmark,Nokia,lundmarkp@nokia.com,Yes,No,44197,44197,No
+Mike,Lazaridis,BlackBerry,lazaridism@blackberry.com,Yes,No,44198,44198,No
+Tim,Cook,Apple,tim.cook@apple.com,Yes,No,44199,44199,No
+Jun,Young-hyun,Samsung,jun-young@samsung.com,Yes,No,44200,44200,No
+Tony,Chen,Oppo,tony.chen@oppo.com,Yes,No,44201,44201,No
+Cher,Wang,HTC,cher.wang@htc.com,Yes,No,44202,44202,No
+John,Doe,,john.doe@admin.org,No,Yes,44203,44203,No

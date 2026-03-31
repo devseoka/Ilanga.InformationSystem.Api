@@ -1,0 +1,6 @@
+@Ilanga.InformationSystem.Api_HostAddress = http://localhost:5152
+
+GET {{Ilanga.InformationSystem.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

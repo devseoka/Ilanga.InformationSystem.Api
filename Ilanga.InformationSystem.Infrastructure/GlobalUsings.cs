@@ -1,0 +1,9 @@
+﻿global using Microsoft.EntityFrameworkCore;
+global using Ilanga.InformationSystem.Domain.Constants;
+global using Ilanga.InformationSystem.Domain.Enums;
+global using Ilanga.InformationSystem.Domain.Models;
+global using Ilanga.InformationSystem.Infrastructure.Extensions;
+global using Microsoft.AspNetCore.Identity.EntityFrameworkCore;
+global using Microsoft.EntityFrameworkCore.Metadata.Builders;
+global using Microsoft.AspNetCore.Http;
+global using Microsoft.EntityFrameworkCore.Diagnostics;

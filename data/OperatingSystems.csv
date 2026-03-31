@@ -1,0 +1,7 @@
+Name,Description,DateCreated,DateModifed,IsDeleted
+Symbian,"Provided a multitasking environment, allowing multiple applications to run simultaneously, and supported various connectivity options like Bluetooth and Wi-F",40238,42005,No
+Android,"An operating system based on a modified version of the Linux kernel and other open-source software, designed primarily for touchscreen-based mobile devices such as smartphones and tablet computers",39714,42006,No
+iOS,"The proprietary operating system developed by Apple for its iPhones, iPads, and iPod Touches, controlling how the device functions and providing a platform for apps",39262,42007,No
+Harmony OS,"Developed by Huawei. Harmony OS is a distributed operating system designed to run across a wide range of smart devices, including smartphones, tablets, PCs, and IoT devices",43716,42008,No
+Microsoft Windows," A series of operating systems for smartphones and personal digital assistants, evolving into the Windows Phone platform and finally Windows 10 Mobile, which aimed for greater PC integration",38481,42009,No
+BlackBerry OS,Provides multitasking and supports specialised input devices adopted by BlackBerry for use in its handheld devices,36179,42010,No

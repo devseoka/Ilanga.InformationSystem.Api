@@ -1,0 +1,30 @@
+Manufacturer,ModelName,Operating System,ReleaseDate,DateCreated,DateModifed,IsDeleted
+Nokia,150 Music,Symbian,45717,45292,45292,No
+Nokia,N8,Symbian,40179,45293,45293,No
+Nokia,C32,Android,44927,45294,45294,No
+Nokia,Lumia 1020,Microsoft Windows,41477,45295,45295,Yes
+BlackBerry,Priv,Android,42036,45296,45296,No
+BlackBerry,KEY 2,Android,43101,45297,45297,No
+BlackBerry,Torch 9800,BlackBerry OS,41671,45298,45298,No
+BlackBerry,Bold Touch 9900,BlackBerry OS,40544,45299,45299,Yes
+Apple,iPhone 17 Pro Max,iOS,45666,45300,45300,No
+Apple,iPhone 17,iOS,45665,45301,45301,No
+Apple,iPhone 11,iOS,43466,45302,45302,No
+Apple,iPhone 13 Pro Max,iOS,44197,45303,45303,No
+Samsung,Galaxy A56,Android,45717,45304,45304,No
+Samsung,Galaxy S24 Ultra,Android,45292,45305,45305,No
+Samsung,Galaxy S25 LE,Android,45717,45306,45306,No
+Samsung,Galaxy Z Fold7,Android,45778,45307,45307,No
+Samsung,Galaxy S23 Ultra,Android,44927,45308,45308,No
+Oppo,Find X9 Pro,Android,45931,45309,45309,No
+Oppo,K13,Android,45748,45310,45310,No
+Oppo,A 60,Android,45292,45311,45311,No
+Oppo,Find N5,Android,45689,45312,45312,No
+HTC,Desire,Android,40179,45313,45313,No
+HTC,Google Nexus One,Android,40180,45314,45314,Yes
+Huawei,Pura 80 Ultra,Harmony OS,45658,45315,45315,No
+Huawei,Nova Filip S,Harmony OS,45659,45316,45316,No
+Huawei,Mate XT Ultimate,Harmony OS,45660,45317,45317,No
+Huawei,P30 Lite,Harmony OS,43831,45318,45318,No
+Huawei,Nova 13,Android,43832,45319,45319,Yes
+Huawei,P20 Pro,Android,43833,45320,45320,No
